@@ -3,10 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
+  <title>이효정 · IP Business PM</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-- ─── Navigation ─── -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">HJ</a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ─── Hero ─── -->
+  <section class="hero" id="home">
+    <div class="hero__left">
+      <p class="hero__label fade-item">IP BUSINESS PM</p>
+
+      <h1 class="hero__title fade-item">
+        콘텐츠를 읽고<br>
+        가치를 만드는<br>
+        이효정
+      </h1>
+
+      <p class="hero__sub fade-item">
+        글로벌 80건+ 계약 · 영상화 5건 리딩 · AI 콘텐츠 제작
+      </p>
+
+      <div class="hero__kpi fade-item">
+        <div class="kpi-item">
+          <span class="kpi-number">80+</span>
+          <span class="kpi-label">Contracts</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-number">8</span>
+          <span class="kpi-label">Global Regions</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-number">5</span>
+          <span class="kpi-label">IP Deals Closed</span>
+        </div>
+      </div>
+
+      <div class="hero__cta fade-item">
+        <a href="#projects" class="btn btn--filled">프로젝트 보기</a>
+        <a href="#contact" class="btn btn--outline">연락하기</a>
+      </div>
+    </div>
+
+    <div class="hero__right fade-item">
+      <div class="hero__orb">
+        <div class="orb__ring">
+          <svg class="orb__text-svg" viewBox="0 0 200 200">
+            <defs>
+              <path id="circle-path" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" />
+            </defs>
+            <text class="orb__rotating-text">
+              <textPath href="#circle-path" startOffset="0%">
+                IP · GLOBAL · AI · PM · IP · GLOBAL · AI · PM ·
+              </textPath>
+            </text>
+          </svg>
+        </div>
+        <div class="orb__core">
+          <span class="orb__initials">HJ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- placeholder sections for anchor links -->
+  <section id="about"   style="height:100vh;display:flex;align-items:center;justify-content:center;color:var(--text-secondary)">About — coming soon</section>
+  <section id="projects" style="height:100vh;display:flex;align-items:center;justify-content:center;color:var(--text-secondary)">Projects — coming soon</section>
+  <section id="skills"  style="height:100vh;display:flex;align-items:center;justify-content:center;color:var(--text-secondary)">Skills — coming soon</section>
+  <section id="contact" style="height:100vh;display:flex;align-items:center;justify-content:center;color:var(--text-secondary)">Contact — coming soon</section>
 
   <script src="main.js"></script>
 </body>
